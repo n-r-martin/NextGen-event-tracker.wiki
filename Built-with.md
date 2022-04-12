@@ -10,12 +10,14 @@ The NextGen event tracker was built with:
   <li><a href="https://purecss.io/" >Pure CSS</a></li>
   <li><a href="https://eonet.gsfc.nasa.gov/" >EONET Api</a></li>
   <li><a href="https://openweathermap.org/" >OpenWeatherMap Api</a></li>
-  <li><a href="" >Node js</a></li>
-  <li><a href="" >AWS</a></li>
-  <li><a href="" >Sequelize</a></li>
-  <li><a href="" >Jaws DB</a></li>
-  <li><a href="" >USGS api</a></li>
-  <li><a href="" >Heroku</a></li>
-  <li><a href="" ></a></li>
+  <li><a href="https://nodejs.org/en/" >Node js</a></li>
+  <li><a href="https://aws.amazon.com/" >AWS</a></li>
+  <li><a href="https://sequelize.org/" >Sequelize</a></li>
+  <li><a href="https://www.jawsdb.com/" >Jaws DB</a></li>
+  <li><a href="https://earthquake.usgs.gov/fdsnws/event/1/" >USGS api</a></li>
+  <li><a href="https://www.heroku.com/home" >Heroku</a></li>
+  <li><a href="https://github.com/node-fetch/node-fetch" >Node Fetch</a></li>
+  <li><a href="https://github.com/motdotla/dotenv#readme" >dotenv</a></li>
+  <li><a href="https://earthdata.nasa.gov/" >Earth Data</a></li>
 
 </ul>
